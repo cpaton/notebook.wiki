@@ -15,3 +15,6 @@ exit
 restart the machine
 
 <https://github.com/boot2docker/boot2docker/blob/master/doc/FAQ.md>
+
+
+need to add -t -i to support sending ctrl+c to process within powershell
