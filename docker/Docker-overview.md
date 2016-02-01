@@ -1,8 +1,15 @@
 only /users mapped by default
+
 stop the machine
+
 setup shared folder in virtual box
+
 use docker-machine to ssh into the machine
+
 create the mount point then mount the virtual box shared folder
+
 store commands in bootlocal.sh
+
 exit
+
 restart the machine
