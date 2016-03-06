@@ -1,5 +1,5 @@
 Architecture
-* CQRS
+* [[CQRS|CQRS]]
 
 Docker
 * [[Overview|Docker-overview]]
