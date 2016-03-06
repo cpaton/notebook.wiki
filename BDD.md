@@ -18,4 +18,3 @@
 
 * [Liz Keogh](http://lizkeogh.com/)
 * [Dan North](http://dannorth.net/blog/)
-* 
