@@ -35,4 +35,10 @@ should then be able to use the docker command line tool e.g. docker images
 
 IP of the machine
 
-docker-machine ip default
+docker-machine ip defaulta
+
+
+
+Jekyll/Github pages
+
+docker run --label=jekyll -v '/c/_cp/Git/notebook.pages:/srv/jekyll' -e 'POLLING=true' -i -t -p 4000:4000 jekyll/jekyll:pages
