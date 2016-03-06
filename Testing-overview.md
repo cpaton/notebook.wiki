@@ -18,3 +18,17 @@ Patterns for test automation that provide value of time and don't slow down a pr
  * Business rules - Business language (Depends on tool)
  * Workflow - Calls to application API (Depends on application)
  * Interactions - technical infrastructure concerns e.g. talking to the database/queues etc (Depends on application)
+
+## Testing with No Harm
+
+[![Testing with no harm](images/Testing with No Harm - Enrico Campidoglio on Vimeo.png)](https://vimeo.com/154312751 "Testing with No Harm - Enrico Campidoglio")
+
+**Synopsis**
+
+We have to change our applications to make them testable, in doing so we can cause harm to the application
+
+**Quotes/Thoughts**
+
+**References**
+
+* [DHH Test Induced Design Damage](http://david.heinemeierhansson.com/2014/test-induced-design-damage.html)
