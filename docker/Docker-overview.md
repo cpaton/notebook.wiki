@@ -18,3 +18,21 @@ restart the machine
 
 
 need to add -t -i to support sending ctrl+c to process within powershell
+
+docker run -v '/c/_cp/Git/notebook.wiki:/wiki' -p 80:80 -t -i notebook-gollum
+
+PowerShell
+
+Need to start the docker machine (host for containers)
+
+docker-machine start default
+
+configure environment so that it can connect
+
+docker-machine env default --shell powershell | invoke-expression
+
+should then be able to use the docker command line tool e.g. docker images
+
+IP of the machine
+
+docker-machine ip default
