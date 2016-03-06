@@ -4,7 +4,7 @@
 
 ## Test automation without a headache: Five key patterns
 
-[![Test Patterns](/images/Test automation without a headache_ Five key patterns - Gojko Adzic on Vimeo.png)](https://vimeo.com/154289460 "Test automation without a headache: Five key patterns - Gojko Adzic")
+[![Test Patterns](images/Test automation without a headache_ Five key patterns - Gojko Adzic on Vimeo.png)](https://vimeo.com/154289460 "Test automation without a headache: Five key patterns - Gojko Adzic")
 
 **Synopsis**
 
