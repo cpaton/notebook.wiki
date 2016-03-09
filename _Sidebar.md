@@ -7,5 +7,5 @@ Docker
 
 Testing
 * [[Current Thinking|testing-current-thinking]]
-* [[Overview|testing-overview]]
+* [[Resources|testing-resources]]
 * [[BDD|BDD]]
