@@ -29,6 +29,12 @@ We have to change our applications to make them testable, in doing so we can cau
 
 **Quotes/Thoughts**
 
+* Tests are as important as production code, but not more important.  
+* Putting tests firsts ala TDD with tests driving the design can lead to creating fake abstractions to support testing.  This can lead to too many mocks and overspecified tests that are tightly linked to implementation
+* Tests should define the behaviour of a system and not its structure
+* Solution -> Test larger units, don't focus on test class per production class.  This leads to testing behaviour and not implementation.  Have a mix of component, integration and end-to-end tests
+* Name your tests after a scenario and not a class being tested
+
 **References**
 
 * [DHH Test Induced Design Damage](http://david.heinemeierhansson.com/2014/test-induced-design-damage.html)
